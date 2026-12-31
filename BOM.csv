@@ -1,0 +1,8 @@
+Reference,Qty,Part,Fit
+J1,1,1x7 male header,2.54 mm
+J2,1,1x4 male header,2.54 mm optional
+J3,1,1x3 male header,2.54 mm
+R1 R2,2,4.7k axial,7.62 mm optional I2C pull-ups
+R3,1,10k 1% axial,7.62 mm
+C1 C2,2,100 nF ceramic >=10V,2.5 mm pitch 5 mm disc
+RT1,1,10k at 25C NTC B3950,2.5 mm pitch max 5 x 2.5 mm body
